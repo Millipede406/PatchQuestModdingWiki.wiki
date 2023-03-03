@@ -1,0 +1,1 @@
+This guide will explain how to start making your own mods for the game!

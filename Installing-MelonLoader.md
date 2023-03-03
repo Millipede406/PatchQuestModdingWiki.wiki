@@ -1,0 +1,1 @@
+This page will explain how to install MelonLoader and how to start playing with mods!

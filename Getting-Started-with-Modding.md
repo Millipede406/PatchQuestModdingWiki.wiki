@@ -1,4 +1,4 @@
-This guide will explain how to start making your own mods for the game!
+This guide will explain how to start making your own mods for the game! Also, if you haven't already, be sure to install MelonLoader first which you can find from the sidebar or the home page.
 # What you need to know
 This guide assumes that you have some basic understanding of the C# programming language and the Unity game engine. If you have no idea what you're doing whatsoever, I'd recommend that you go and follow some tutorials and mess around with the Unity engine first. If you don't want to do that, then you'll probably just have to ask someone who knows what they are doing with C#, like me (Feel free to ping me in the discord server, I'll help you to the best of my ability)
 

@@ -8,16 +8,4 @@ Hello! Welcome to the Patch Quest modding wiki! This is a documentation of the g
 
 # Important Pages
 Here I will list some important pages that will probably come in handy while modding the game
-* But
-* There
-* Is
-* No
-* Documentation
-* Yet
-* So 
-* This
-* Will
-* Come
-* Soon
-* Maybe
-* Probably
+* [PatchQuest.Player](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Player)

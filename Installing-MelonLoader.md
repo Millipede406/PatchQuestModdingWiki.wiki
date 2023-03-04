@@ -70,5 +70,16 @@ At the moment we don't have a single place to find mods, but if the modding comm
 For now, I'll link a page where you will be able to find all of the good mods, but we will probably move it somewhere in the future.
 [Get Mods](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/Get-Mods)
 
+# Launching the Vanilla version of the game
+Once you have installed mods, chances are that you'll want to play the vanilla game again at some point. And although you could do so by just uninstalling MelonLoader, there is actually a much easier and quicker solution.
+First, navigate back to the properties menu (where you found the local files earlier in the guide) and click on the `General` tab
+
+![general tab](https://media.discordapp.net/attachments/1081383511153455217/1081461547186016326/image.png)
+
+Now, all you have to do is type `--no-mods` in the launch options text box as shown below
+
+![--no-mods](https://media.discordapp.net/attachments/1081383511153455217/1081461596657815644/image.png)
+
+It's that easy. And when you want to play with mods again you can just go and remove it.
 
 

@@ -10,7 +10,7 @@ public struct DarknessSettings
 ???
 
 ### public static [DarknessSettings](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.DarknessSettings) Light
-???
+Darkness settings for no darkness.
 
 ### public static [DarknessSettings](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.DarknessSettings) Dark
 ???
@@ -22,7 +22,8 @@ public struct DarknessSettings
 ???
 
 ### public static [DarknessSettings](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.DarknessSettings) Fog
-???
+Darkness settings in the following rooms:
+* Bat Shrine
 
 ### public Color Color
 ???

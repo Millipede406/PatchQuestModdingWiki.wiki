@@ -8,431 +8,431 @@ A class that manages the players.
 
 ## Properties
 
-#### `public `[`PlayerIndex`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PlayerIndex)` Index`
+#### public [PlayerIndex](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PlayerIndex) Index
 ???
 
-#### `public `[`PlayerView`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PlayerView)` PlayerView`
+#### public [PlayerView](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PlayerView) PlayerView
 ???
 
-#### `public `[`Positioner`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Positioner)` Positioner`
+#### public [Positioner](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Positioner) Positioner
 ???
 
-#### `public `[`Collider`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Collider)` Collider`
+#### public [Collider](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Collider) Collider
 ???
 
-#### `public `[`MovementPhysics`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MovementPhysics)` MovementPhysics`
+#### public [MovementPhysics](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MovementPhysics) MovementPhysics
 ???
 
-#### `public `[`PlayerStatus`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PlayerStatus)` Status`
+#### public [PlayerStatus](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PlayerStatus) Status
 ???
 
-#### `public `[`PlayerActions`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PlayerActions)` Actions`
+#### public [PlayerActions](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PlayerActions) Actions
 ???
 
-#### `public `[`Nutriblaster`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Nutriblaster)` Blaster`
+#### public [Nutriblaster](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Nutriblaster) Blaster
 ???
 
-#### `public `[`Lasso`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Lasso)` Lasso`
+#### public [Lasso](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Lasso) Lasso
 ???
 
-#### `public `[`PinPress`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PinPress)` Capturer`
+#### public [PinPress](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PinPress) Capturer
 ???
 
-#### `public `[`ActorSettings`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.ActorSettings)` ActorSettings`
+#### public [ActorSettings](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.ActorSettings) ActorSettings
 ???
 
-#### `public `[`ActorModifier`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.ActorModifier)` ActorModifier`
+#### public [ActorModifier](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.ActorModifier) ActorModifier
 ???
 
-#### `public int FacingScale`
+#### public int FacingScale
 ???
 
-#### `public bool IsBallooning`
+#### public bool IsBallooning
 ???
 
-#### `public `[`JumpUpdater`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.JumpUpdater)` Jumper`
+#### public [JumpUpdater](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.JumpUpdater) Jumper
 ???
 
-#### `public `[`AttachmentSet`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.AttachmentSet)` Attachments`
+#### public [AttachmentSet](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.AttachmentSet) Attachments
 ???
 
-#### `public `[`MonsterSpecies`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterSpecies)` CurrentMount`
+#### public [MonsterSpecies](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterSpecies) CurrentMount
 ???
 
-#### `public `[`MonsterVariant`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterVariant)` CurrentVariant`
+#### public [MonsterVariant](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterVariant) CurrentVariant
 ???
 
-#### `public `[`MonsterSkin`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterSkin)` CurrentSkin`
+#### public [MonsterSkin](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterSkin) CurrentSkin
 ???
 
-#### `public `[`PetSettings`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PetSettings)` CurrentPetSettings`
+#### public [PetSettings](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PetSettings) CurrentPetSettings
 ???
 
-#### `public float Stamina`
+#### public float Stamina
 ???
 
-#### `public float MaxStamina`
+#### public float MaxStamina
 ???
 
-#### `public bool NeedsStaminaDrop`
+#### public bool NeedsStaminaDrop
 ???
 
-#### `public bool IsJumping`
+#### public bool IsJumping
 ???
 
-#### `public `[`Team`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Team)` Team`
+#### public [Team](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Team) Team
 ???
 
-#### `public Vector3 WorldPosition`
+#### public Vector3 WorldPosition
 ???
 
-#### `public Vector3 ShootPosition`
+#### public Vector3 ShootPosition
 ???
 
-#### `public bool IgnoresPause`
+#### public bool IgnoresPause
 ???
 
-#### `public `[`ActorStatus`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.ActorStatus)` ActorStatus`
+#### public [ActorStatus](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.ActorStatus) ActorStatus
 ???
 
-#### `public float OrbitDistance`
+#### public float OrbitDistance
 ???
 
-#### `public float MyTimeScaling`
+#### public float MyTimeScaling
 ???
 
-#### `public float Scaling`
+#### public float Scaling
 Returns `1` constantly. I haven't found anything that would change the value.
 
 readonly
 
-#### `public `[`Controller`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Controller)` Controller`
+#### public [Controller](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Controller) Controller
 ???
 
-#### `public `[`MobileView`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MobileView)` View`
+#### public [MobileView](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MobileView) View
 ???
 
-#### `public `[`PlayerHud`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Views.PlayerHud)` MyHud`
+#### public [PlayerHud](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Views.PlayerHud) MyHud
 ???
 
-#### `public bool IsConnected`
+#### public bool IsConnected
 ???
 
-#### `public bool IsActive`
+#### public bool IsActive
 ???
 
-#### `public bool IsSpawned`
+#### public bool IsSpawned
 ???
 
-#### `public bool RequiresRespawn`
+#### public bool RequiresRespawn
 ???
 
-#### `public bool IsNeutralised`
+#### public bool IsNeutralised
 ???
 
-#### `public bool IsImmune`
+#### public bool IsImmune
 ???
 
-#### `public bool IsFullyImmune`
+#### public bool IsFullyImmune
 ???
 
-#### `public bool IsControllable`
+#### public bool IsControllable
 ???
 
-#### `public bool IsInvisible`
+#### public bool IsInvisible
 ???
 
-#### `public bool IsTargetable`
+#### public bool IsTargetable
 ???
 
-#### `public bool HasPassive`
+#### public bool HasPassive
 ???
 
-#### `public bool HasVikingSpirit`
+#### public bool HasVikingSpirit
 ???
 
-#### `public bool HasFinalSprint`
+#### public bool HasFinalSprint
 ???
 
-#### `public bool IsTired`
+#### public bool IsTired
 ???
 
-#### `public bool IsDismounting`
+#### public bool IsDismounting
 ???
 
-#### `public bool BoostAllStats`
+#### public bool BoostAllStats
 ???
 
-#### `public `[`CollisionType`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.CollisionType)` CurrentCollisionType`
+#### public [CollisionType](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.CollisionType) CurrentCollisionType
 ???
 
-#### `public float ColliderSize`
+#### public float ColliderSize
 No effect
 
-#### `public float HurtboxThickness`
+#### public float HurtboxThickness
 ???
 
-#### `public bool IsShrunk`
+#### public bool IsShrunk
 ???
 
-#### `public bool IsMega`
+#### public bool IsMega
 ???
 
-#### `public `[`PhysicsSettings`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PhysicsSettings)` PhysicsData`
+#### public [PhysicsSettings](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PhysicsSettings) PhysicsData
 ???
 
-#### `public `[`ShooterSettings`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.ShooterSettings)` ShooterSettings`
+#### public [ShooterSettings](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.ShooterSettings) ShooterSettings
 ???
 
-#### `public `[`FlightMode`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.FlightMode)` FlightMode`
+#### public [FlightMode](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.FlightMode) FlightMode
 ???
 
-#### `public bool IsLevitating`
+#### public bool IsLevitating
 ???
 
-#### `public bool IsFloating`
+#### public bool IsFloating
 ???
 
-#### `public bool IsUsingNoAbilities`
+#### public bool IsUsingNoAbilities
 ???
 
-#### `public bool IsDestroyed`
+#### public bool IsDestroyed
 ???
 
-#### `public float UseHoldDuration`
+#### public float UseHoldDuration
 ???
 
-#### `public static float DAMAGE_SCALE`
+#### public static float DAMAGE_SCALE
 no effect on change
 
-#### `public static float SKILL_DAMAGE_SCALE`
+#### public static float SKILL_DAMAGE_SCALE
 ???
 
-#### `public static float COOLDOWN_SCALING`
+#### public static float COOLDOWN_SCALING
 ???
 
-#### `public static float STAMINA_DRAIN_INTERVAL`
+#### public static float STAMINA_DRAIN_INTERVAL
 ???
 
-#### `public static float STAMINA_DRAIN_ACCEL`
+#### public static float STAMINA_DRAIN_ACCEL
 ???
 
-#### `public static float STAMINA_DRAIN_RATE`
+#### public static float STAMINA_DRAIN_RATE
 ???
 
-#### `public static float COLLIDER_SIZE`
+#### public static float COLLIDER_SIZE
 ???
 
-#### `public static float MOUNT_COLLIDER_SIZE`
+#### public static float MOUNT_COLLIDER_SIZE
 ???
 
-#### `public static float TERRAIN_BUILDUP_SCALING`
+#### public static float TERRAIN_BUILDUP_SCALING
 ???
 
-#### `public static float TERRAIN_DAMAGE_SCALING`
+#### public static float TERRAIN_DAMAGE_SCALING
 ???
 
-#### `public static List<`[`MonsterSpecies`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterSpecies)`> MountedSpecies`
+#### public static List<[MonsterSpecies](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterSpecies)> MountedSpecies
 ???
 
-#### `public static `[`Player`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Player)` P1`
+#### public static [Player](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Player) P1
 ???
 
-#### `public static `[`Player`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Player)` P2`
+#### public static [Player](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Player) P2
 ???
 
-#### `public float immunity`
+#### public float immunity
 ???
 
-#### `public float shrinkScaling`
+#### public float shrinkScaling
 ???
 
-#### `public float actorModifierDuration`
+#### public float actorModifierDuration
 ???
 
-#### `public `[`MovementWiggler`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MovementWiggler)` wiggler`
+#### public [MovementWiggler](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MovementWiggler) wiggler
 ???
 
-#### `public bool dismounting`
+#### public bool dismounting
 ???
 
-#### `public float mountWarningTime`
+#### public float mountWarningTime
 ???
 
-#### `public int mountWarningTick`
+#### public int mountWarningTick
 ???
 
-#### `public float flyDuration`
+#### public float flyDuration
 ???
 
-#### `public float swimDuration`
+#### public float swimDuration
 ???
 
-#### `public float monsterContactCooldown`
+#### public float monsterContactCooldown
 ???
 
-#### `public `[`Dummy`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Dummy)` lastContactDummy`
+#### public [Dummy](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Dummy) lastContactDummy
 ???
 
 ## Methods
 
-#### `public static void ActivateSparkJacket(`[`Player`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Player)` player, float stunDuration, float pushScaling, float damage, bool lowerGuard)`
+#### public static void ActivateSparkJacket([Player](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Player) player, float stunDuration, float pushScaling, float damage, bool lowerGuard)
 ???
 
-#### `public static void ActivateMonstaphone(`[`Player`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Player)` player)`
+#### public static void ActivateMonstaphone([Player](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Player) player)
 ???
 
-#### `public static void ResetSwapSaddle()`
+#### public static void ResetSwapSaddle()
 ???
 
-#### `public `[`TerrainBehaviour`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.TerrainBehaviour)` CurrentTerrainEffects(bool includeCrossings)`
+#### public [TerrainBehaviour](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.TerrainBehaviour) CurrentTerrainEffects(bool includeCrossings)
 ???
 
-returns [`TerrainBehaviour`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.TerrainBehaviour): ???
+returns [TerrainBehaviour](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.TerrainBehaviour): ???
 
-#### `public new string ToString()`
+#### public new string ToString()
 ???
 
-returns `string`: ???
+returns string: ???
 
-#### `public bool TrySpawnAt(`[`PatchCoordinates`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PatchCoordinates)` spawnCoords)`
-???
-
-returns `bool`: ???
-
-#### `public void Revive()`
-???
-
-#### `public void FullReset()`
-???
-
-#### `public void StatusReset()`
-???
-
-#### `public void Destroy()`
-???
-
-#### `public void MountMonster(`[`Monster`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Monster)` mount)`
-???
-
-#### `public bool ApplyMount(`[`MonsterSpecies`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterSpecies)` newMount, `[`MonsterVariant`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterVariant)` newVariant, `[`MonsterSkin`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterSkin)` newSkin, `[`PetSettings`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PetSettings)` petSettings = null)`
+#### public bool TrySpawnAt([PatchCoordinates](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PatchCoordinates) spawnCoords)
 ???
 
 returns `bool`: ???
 
-#### `public void ReplaceSkin(`[`MonsterSkin`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterSkin)` newSkin)`
+#### public void Revive()
 ???
 
-#### `public void Dismount(bool spawnMonster = true, bool canDismountMates = true)`
+#### public void FullReset()
 ???
 
-#### `public void SpawnExitingMount(`[`MonsterSpecies`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterSpecies)` species, `[`MonsterSkin`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterSkin)` skin, `[`MonsterVariant`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterVariant)` variant, bool canDismountMates = true)`
+#### public void StatusReset()
 ???
 
-#### `public void GainStamina (float gainAmount, bool energising)`
+#### public void Destroy()
 ???
 
-#### `public void DrainStamina(float drainAmount, bool showPopup = false`
+#### public void MountMonster([Monster](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Monster) mount)
 ???
 
-#### `public void GrantImmunity(float duration)`
+#### public bool ApplyMount([MonsterSpecies](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterSpecies) newMount, [MonsterVariant](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterVariant) newVariant, [MonsterSkin](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterSkin) newSkin, [PetSettings](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PetSettings) petSettings = null)
+???
+
+returns `bool`: ???
+
+#### public void ReplaceSkin([MonsterSkin](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterSkin) newSkin)
+???
+
+#### public void Dismount(bool spawnMonster = true, bool canDismountMates = true)
+???
+
+#### public void SpawnExitingMount([MonsterSpecies](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterSpecies) species, [MonsterSkin](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterSkin) skin, [MonsterVariant](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.MonsterVariant) variant, bool canDismountMates = true)
+???
+
+#### public void GainStamina (float gainAmount, bool energising)
+???
+
+#### public void DrainStamina(float drainAmount, bool showPopup = false
+???
+
+#### public void GrantImmunity(float duration)
 Grants the player immunity to damage and harmful ailments for `duration` seconds
 
-#### `public void GrantShortImmunity()`
+#### public void GrantShortImmunity()
 ???
 
-#### `public void GrantLongImmunity()`
+#### public void GrantLongImmunity()
 ???
 
-#### `public bool TryTakeDamage()`
-???
-
-returns `bool`: ???
-
-#### `public bool TryTakeDamage(`[`Ailment`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Ailment)` ailment, float amount)`
+#### public bool TryTakeDamage()
 ???
 
 returns `bool`: ???
 
-#### `public bool TryTakeDamage(`[`Ailment`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Ailment)` ailment, float amount, Vector3 direction, `[`Shot`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Shot)` shot = null)`
+#### public bool TryTakeDamage([Ailment](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Ailment) ailment, float amount)
 ???
 
 returns `bool`: ???
 
-#### `public void ApplyAilment(`[`Ailment`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Ailment)` ailment`
-???
-
-#### `public void SetActorSettings(`[`ActorSettings`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.ActorSettings)` settings)`
-???
-
-#### `public void SetActorModifier(`[`ActorModifier`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.ActorModifier)` modifier, float duration)`
-???
-
-#### `public void StopMomentum(float strength)`
-???
-
-#### `public void SetFacing(int newFacing)`
-???
-
-#### `public void SetBallooning(bool ballooning)`
-???
-
-#### `public void OnTacticFinished(`[`Tactic`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Tactic)` tactic)`
-???
-
-#### `public void Interrupt(float duration)`
-???
-
-#### `public void Update()`
-???
-
-#### `public void OnRevertModifier()`
-???
-
-#### `public void UpdateTerrain()`
-???
-
-#### `public bool ResistsTerrainDamage(`[`Ailment`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Ailment)` ailment, bool isDry)`
+#### public bool TryTakeDamage([Ailment](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Ailment) ailment, float amount, Vector3 direction, [Shot](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Shot) shot = null)
 ???
 
 returns `bool`: ???
 
-#### `public void ApplyTerrainDamage(float damageRate, `[`Ailment`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Ailment)` ailment, bool isDry)`
+#### public void ApplyAilment([Ailment](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Ailment) ailment
 ???
 
-#### `public void UpdateDismount()`
+#### public void SetActorSettings([ActorSettings](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.ActorSettings) settings)
 ???
 
-#### `public `[`Obstacle`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Obstacle)` TryFindContactObstacle()`
+#### public void SetActorModifier([ActorModifier](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.ActorModifier) modifier, float duration)
+???
+
+#### public void StopMomentum(float strength)
+???
+
+#### public void SetFacing(int newFacing)
+???
+
+#### public void SetBallooning(bool ballooning)
+???
+
+#### public void OnTacticFinished([Tactic](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Tactic) tactic)
+???
+
+#### public void Interrupt(float duration)
+???
+
+#### public void Update()
+???
+
+#### public void OnRevertModifier()
+???
+
+#### public void UpdateTerrain()
+???
+
+#### public bool ResistsTerrainDamage([Ailment](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Ailment) ailment, bool isDry)
+???
+
+returns `bool`: ???
+
+#### public void ApplyTerrainDamage(float damageRate, [Ailment](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Ailment) ailment, bool isDry)
+???
+
+#### public void UpdateDismount()
+???
+
+#### public [Obstacle](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Obstacle) TryFindContactObstacle()
 ???
 
 returns [`Obstacle`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Obstacle): ???
 
-#### `public `[`BaseLoot`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.BaseLoot)` TryFindContactLoot()`
+#### public [`BaseLoot`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.BaseLoot) TryFindContactLoot()
 ???
 
 returns [`BaseLoot`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.BaseLoot): ???
 
-#### `public `[`Monster`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Monster)` TryFindContactMonster()`
+#### public [Monster](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Monster) TryFindContactMonster()
 ???
 
 returns [`Monster`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Monster): ???
 
-#### `public bool CanBeUsed(`[`Player`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Player)` user, `[`UseButton`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.UseButton)` button)`
+#### public bool CanBeUsed([Player](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Player) user, [UseButton](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.UseButton) button)
 ???
 
-returns `bool`: ???
+returns bool: ???
 
-#### `public void TryUse(`[`Player`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Player)` user, `[`UseButton`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.UseButton)`, float completion)`
+#### public void TryUse([Player](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Player) user, [UseButton](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.UseButton), float completion)
 ???
 
 
 ## Constructors
 
-#### `public Player(`[`PlayerIndex`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PlayerIndex)`)
+#### public Player([PlayerIndex](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PlayerIndex))
 ???
 
-#### `static Player()`
+#### static Player()
 ???
 
 # Code

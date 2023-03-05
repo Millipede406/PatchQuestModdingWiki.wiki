@@ -48,9 +48,8 @@ returns `bool`: ???
 ## Constructors
 
 ### public [DarknessSettings](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.DarknessSettings)(Color color, float intensity, float distortion)
-Creates a new [`DarknessSettings`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.DarknessSettings), with a color of `color`, `intensity` intensity and `distortion` distortion.
+Creates a new [`DarknessSettings`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.DarknessSettings), with a [Color](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.DarknessSettings#public-color-color) of `color`, `intensity` [Intensity](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.DarknessSettings#public-float-intensity) and `distortion` [Distortion](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.DarknessSettings#public-float-distortion)
 
-`intensity` controls the intensity of the darkness effect, with 0 being completely invisible, `color` determining the color of the darkness effect, and `distortion` determining ???
 
 #### overloads:
 

@@ -102,7 +102,9 @@ A class that manages the players.
 ???
 
 #### `public float Scaling`
-???
+Returns `1` constantly. I haven't found anything that would change the value.
+
+readonly
 
 #### `public `[`Controller`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.Controller)` Controller`
 ???

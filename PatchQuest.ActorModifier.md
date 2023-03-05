@@ -1,18 +1,20 @@
 # Documentation
-`public struct ActorModifier`
+```cs
+public struct ActorModifier
+```
 ???
 
 ## Properties
 
-#### `public bool IsActive`
+#### public bool IsActive
 ???
 
-#### `public static `[`ActorModifier`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.ActorModifier)` Neutral`
+#### public static [ActorModifier](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.ActorModifier) Neutral
 ???
 
 ## Constructors
 
-#### `static ActorModifier()`
+#### static ActorModifier()
 ???
 # Code
 

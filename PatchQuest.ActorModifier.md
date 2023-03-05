@@ -10,8 +10,6 @@
 #### `public static `[`ActorModifier`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.ActorModifier)` Neutral`
 ???
 
-
-#### ``
 ## Constructors
 
 #### `static ActorModifier()`

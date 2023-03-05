@@ -1,5 +1,7 @@
 In this guide I will explain how to **install** melon loader, install mods and edit mod config, which is basically everything you should need to know to start playing around with mods.
 
+> Also, please note that this guide is based on **windows**, so if you use any other OS, you'll probably have to do some wacky stuff with Wine to get it to work.
+
 # Installing MelonLoader
 Luckily, installing MelonLoader is actually very simple, but I will go into detail about it just in case you have some issues. (If this guide doesn't solve the issues you should just ask in the modding thread (inside the wiki progress channel in the patch quest discord).
 ## Installing the Prerequisites

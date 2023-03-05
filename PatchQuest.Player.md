@@ -1,8 +1,11 @@
+# Documentation
+
 ```cs
 public class Player : Il2CppSystem.Object
 ```
 
-#Documentation
+A class that manages the players.
+
 ## Properties
 
 #### `public `[`PlayerIndex`](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/PatchQuest.PlayerIndex)` Index`

@@ -12,4 +12,9 @@ DebugMod is a mod that aims to make mod development easier by providing tools th
 * [Millipede's YouTube](https://youtube.com/@MillimediaGames)
 * [Millipede's Twitch](https://twitch.tv/MillimediaGames)
 
+## **FogMod** by **MillimediaGames**
+A mod which adds fog. You can play through the entire game but filled with fog so it is hard to see anything. Also made by me
+* [Download](https://github.com/Millipede406/FogMod/releases)
+* [Source Code](https://github.com/Millipede406/FogMod)
+
 That's it. Yep.

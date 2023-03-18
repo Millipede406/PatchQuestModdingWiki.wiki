@@ -64,7 +64,7 @@ using {Your mod namespace};
 ```
 and at the bottom. :
 ```cs
-[assembly: MelonInfo(typeof({Your main mod class}), "{Name of your mod}", "{Version of your mod}", "{Author of the mod (your name)}"]
+[assembly: MelonInfo(typeof({Your main mod class}), "{Name of your mod}", "{Version of your mod}", "{Author of the mod (your name)}")]
 [assembly: MelonGame("Lychee Game Labs", "Patch Quest")]
 ```
 The following is a snippet of code of how it should look:

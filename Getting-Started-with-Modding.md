@@ -165,6 +165,10 @@ If anything hasn't worked, feel free to ask questions, you can go to the modding
 
 Also if any part of the guide doesn't actually make sense, be sure to tell me so I can modify it so it does. Thank you!
 
+# ModdingUtilities
+I have made a mod that you can use to make mods easier, you can find the documentation and downloads here: 
+https://github.com/Millipede406/ModdingUtilities
+
 
 
 

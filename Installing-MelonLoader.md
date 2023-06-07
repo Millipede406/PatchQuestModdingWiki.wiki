@@ -70,10 +70,18 @@ After you close the game again, you should find a bunch of extra folders have be
 * `UserData` is where all the config for your mods will be placed in. With MelonLoader, you will get a file called `MelonConfig.cfg` which is where most of your mod config will be stored. Other bigger mods with lots of config might place their config in a separate file. For example, with my DebugMod, you will find the config in `DebugMod.cfg`.
 * And finally, `Plugins` is where you install plugins.
 
-## Getting your hands on some MODS
-At the moment we don't have a single place to find mods, but if the modding community gets large enough, at some point we will probably end up creating a new discord server. The best places to find mods will probably be the modding thread in the wiki channel in the patch quest server, and maybe also in the patch quest server forums.
-For now, I'll link a page where you will be able to find all of the good mods, but we will probably move it somewhere in the future.
-[Get Mods](https://github.com/Millipede406/PatchQuestModdingWiki/wiki/Get-Mods)
+## Installing the Thunderstore Mod Manager
+The Thunderstore Mod Manager is the mod manager that we are using for Patch Quest. And luckily it's super easy to use and install. First of all, you need to go to the Thunderstore page on Overwolf, and download the installer.
+
+[Thunderstore Mod Manager](https://www.overwolf.com/app/Thunderstore-Thunderstore_Mod_Manager)
+
+Then you will need to run it. This works pretty much the same as you would for any other program you want to install. Overwolf will probably pop up with its sidebar thing, and say that it is installing.
+
+After it has done this, you should be able to open it up, and then you will be prompted to select which game you want to manage mods for. Thunderstore works for many games, but of course you'll want to select Patch Quest. I'd recommend favoriting Patch Quest and setting it as default too, so you don't have to find it each time.
+
+Then after this you can install mods through the Get Mods tab, edit your config through Thunderstore, etc. You will need to also install MelonLoader through Thunderstore, but that's only about 2 clicks and 10 seconds of waiting. It's not challenging.
+
+Because mods are installed through Thunderstore, you need to launch Patch Quest by clicking on the modded button in the top right. Launching through steam, or in another way won't work.
 
 # Launching the Vanilla version of the game
 Once you have installed mods, chances are that you'll want to play the vanilla game again at some point. And although you could do so by just uninstalling MelonLoader, there is actually a much easier and quicker solution.
@@ -86,5 +94,7 @@ Now, all you have to do is type `--no-mods` in the launch options text box as sh
 ![--no-mods](https://media.discordapp.net/attachments/1081383511153455217/1081461596657815644/image.png)
 
 It's that easy. And when you want to play with mods again you can just go and remove it.
+
+If you're using Thunderstore, I'd recommend leaving the `--no-mods` launch argument in steam, so that MelonLoader will only be loaded when you launch through Thunderstore.
 
 

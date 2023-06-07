@@ -1,3 +1,5 @@
+> Please note, we are currently waiting for Liam to release a mono build of the game, and when that happens, this documentation will probably be deleted as it will be no longer necessary.
+
 # Documentation
 
 ```cs

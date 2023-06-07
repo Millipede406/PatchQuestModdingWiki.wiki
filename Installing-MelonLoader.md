@@ -22,6 +22,7 @@ Once you have opened this file, it should pop up with a GUI similar to the one s
 ![melonloader installer GUI](https://media.discordapp.net/attachments/1081383511153455217/1081386414555549736/image.png)
 
 In the first field, you will need to find the folder where Patch Quest is installed. If you don't know where Patch Quest is installed, there will be a short guide below
+
 ## Locating the Patch Quest installation location
 First you will need to open steam, and find Patch Quest in your games menu. This can either be done in the sidebar or through your home page, it doesn't really matter.
 
@@ -49,6 +50,8 @@ And then that is your Patch Quest installation location.
 ## Installing MelonLoader
 
 Now that you have done that, you will need to fill out the properties in MelonLoader. You will put the folder that Patch Quest is located in (the folder the .exe is located in, please make sure that you aren't selecting any other folders), you will select the version (as latest most likely), and this is the most important step: **Make sure you set the Game Arch to x64**
+
+> Patch Quest uses MelonLoader v0.5.7 for modding, so make sure you're installing that version or it won't work
 
 And then you should simply be able to hit install, and then you will have installed MelonLoader.
 
